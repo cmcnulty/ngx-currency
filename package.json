@@ -10,7 +10,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test ngx-currency",
     "lint": "ng lint",
-    "prepare": "husky"
+    "prepare": "npm run build:lib"
   },
   "private": true,
   "dependencies": {
